@@ -5,35 +5,233 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>탄소중립 이란?</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+
 </head>
 <body>
   <!-- 고정 크기 1920x877 히어로 영역 -->
   <section class="hero" role="img" aria-label="탄소중립 소개 섹션">
     <div class="hero__inner">
-      <!-- 타이틀 영역 -->
-      <p class="hero__eyebrow">Carbon</p>
-      <h1 class="hero__title">탄소중립 이란?</h1>
+      <!-- 접근성용 숨김 타이틀 -->
+      <h1 class="sr-only">탄소중립 이란?</h1>
+
+      <!-- 타이틀 이미지 -->
+      <img src="img/carbon1.png" alt="탄소중립 이란?" class="hero__titleimg" width="439" height="113" />
+
+      <!-- 리드 카피 -->
       <p class="hero__lead">
         우리가 배출하는 탄소량과 흡수·제거하는 탄소량을 같게 하여<br />
         2050년까지 실질적인 탄소 배출량을 ‘0’으로 만드는 것을 의미한다.
       </p>
 
-      <!-- 동그라미 이미지 5개 -->
-      <div class="hero__circles">
-        <img src="img/carbon1_1_2_1.png" alt="에너지" class="circle" />
-        <img src="c2.png" alt="소비" class="circle" />
-        <img src="c3.png" alt="수송" class="circle" />
-        <img src="c4.png" alt="자원순환" class="circle" />
-        <img src="c5.png" alt="흡수원" class="circle" />
+      <!-- 아이콘 3개 / 화살표 / 아이콘 2개 스택 레이아웃 -->
+      <div class="hero__stack">
+        <!-- 윗줄: 3개 -->
+        <div class="hero__row hero__row--top">
+          <img src="img/carbon1_1_2_1.png" alt="에너지" class="circle" />
+          <img src="img/carbon1_1_2_2.png" alt="소비" class="circle" />
+          <img src="img/carbon1_1_2_3.png" alt="수송" class="circle" />
+        </div>
+
+        <!-- 가운데: 파란 화살표 PNG -->
+        <div class="hero__arrowwrap">
+          <img src="img/Net-Zero_arrow.png" alt="탄소중립" class="hero__arrow" width="439" height="113" />
+        </div>
+
+        <!-- 아랫줄: 2개 -->
+        <div class="hero__row hero__row--bottom">
+          <img src="img/carbon1_1_2_4.png" alt="자원순환" class="circle" />
+          <img src="img/carbon1_1_2_5.png" alt="흡수원" class="circle" />
+        </div>
       </div>
-
-      <!-- 가운데 배지 -->
-      <div class="hero__badge">탄소중립</div>
     </div>
-
     <!-- 좌/우 지구 이미지 -->
-    <img class="earth earth--left" src="img/carbon1_1_1.png" alt="배출 많은 지구" />
+    <img class="earth earth--left"  src="img/carbon1_1_1.png" alt="배출 많은 지구" />
     <img class="earth earth--right" src="img/carbon1_1_3.png" alt="흡수 많은 지구" />
   </section>
+
+<section class="scene" aria-label="기후변화 소개 섹션">
+    <div class="scene__inner">
+      <header class="scene__header">
+          <h1 class="sr-only">기후변화 현상</h1>
+
+  <!-- 실제 보이는 타이틀 이미지 -->
+  <img
+    src="img/gihoo_title.png"
+    alt="기후변화 현상"
+    class="title-img"
+    width="324"
+    height="50"
+  />
+        <p>전세계적으로 지속적으로 배출되고 있는 온실가스로 인해 기후 문제가 발생하고 있습니다.</p>
+      </header>
+
+      <!-- 카드 3개 (예시 텍스트) -->
+      <div class="cards">
+        <article class="card">
+          <h3>기온 상승</h3>
+          <p>전 지구 평균기온은 지속적으로 상승하고 있으며, 연평균 기온은 산업화(1850~1900) 이전보다 1.11℃ 상승(’21년 기준)하였습니다.</p>
+        </article>
+
+        <article class="card">
+          <h3>해수면 상승</h3>
+          <p>지구 평균 해수면은 연간 약 4.5mm씩 지속 상승하여 약 0.2m 상승했습니다(’93~’21년 기준). 이로 인해 전 세계적으로 장마, 홍수, 폭염, 산불, 한파, 폭설 등 극심한 이상기후 현상이 발생하고 있습니다.</p>
+        </article>
+
+        <article class="card">
+          <h3>기상 이변</h3>
+          <p>또한, 기상이변으로 인한 경제적 피해 발생이 지속되고 있는데, ’20년 자연재해로 인해 전지구적으로 약 8,200명의 인명피해와 약 2,100억 달러의 경제적 손실이 발생했습니다.</p>
+        </article>
+      </div>
+
+      <!-- 중앙 슬라이드 -->
+      <!-- 캐러셀: 가운데 배치 -->
+<div class="carousel" aria-label="기후 변화 이미지 슬라이드">
+		
+ <!-- 좌우 내비 -->
+	<!-- 좌우 내비 -->
+<button class="carousel__nav nav--prev" aria-label="이전">
+  <img src="img/arr_white.png" alt="이전" width="63" height="63" />
+</button>
+
+<button class="carousel__nav nav--next" aria-label="다음">
+  <img src="img/arr_white.png" alt="다음" width="63" height="63" />
+</button>
+
+
+  <div class="carousel__viewport">
+    <ul class="carousel__track">
+      <!-- JS가 양 끝 클론을 추가하므로, 여기엔 실제 5장만 넣으면 됨 -->
+      <li class="carousel__slide"><img src="img/contents1.png" alt="기후 장면 1"></li>
+      <li class="carousel__slide"><img src="img/contents2.png" alt="기후 장면 2"></li>
+      <li class="carousel__slide"><img src="img/contents3.png" alt="기후 장면 3"></li>
+      <li class="carousel__slide"><img src="img/contents4.png" alt="기후 장면 4"></li>
+      <li class="carousel__slide"><img src="img/contents5.png" alt="기후 장면 5"></li>
+    </ul>
+  </div>
+
+
+  <!-- 인디케이터 + 일시정지 -->
+  <div class="carousel__controls">
+    <div class="carousel__dots" role="tablist" aria-label="슬라이드 페이지">
+      <button class="dot is-active" role="tab" aria-label="1번"></button>
+      <button class="dot" role="tab" aria-label="2번"></button>
+      <button class="dot" role="tab" aria-label="3번"></button>
+      <button class="dot" role="tab" aria-label="4번"></button>
+      <button class="dot" role="tab" aria-label="5번"></button>
+    </div>
+    <button class="carousel__pause" aria-pressed="false" aria-label="자동재생 일시정지/재생"></button>
+  </div>
+	<p class="carousel__source">*출처: 아시아개발은행</p>
+</div>
+
+      </div>
+    </div>
+  </section>
+	
+	<!-- 탄소중립 사회 전환 섹션 -->
+<!-- 탄소중립 사회 전환 섹션 -->
+<section class="change" aria-label="탄소중립 사회 전환을 위한 변화">
+	 <!-- 구름 레이어 -->
+  <div class="change__clouds" aria-hidden="true">
+    <img src="img/carbon1_3_cloude1.png" alt="" class="cloud cloud--sm">
+    <img src="img/carbon1_3_cloude2.png" alt="" class="cloud cloud--lg">
+  </div>
+  <div class="change__inner">
+    <!-- 접근성용 숨김 제목 -->
+    <h2 class="sr-only">탄소중립 사회 전환을 위한 변화</h2>
+
+    <!-- 메인 타이틀 -->
+    <img
+      src="img/change_title.png"
+      alt="탄소중립 사회 전환을 위한 변화"
+      class="change__titleimg"
+      width="439"
+      height="113"
+    />
+
+    <!-- 본문 -->
+    <div class="change__text">
+      <p>
+        국제사회에서는 기후 문제의 심각성을 인식하고 문제 해결을 위해 ‘교토의정서(’97)’에 이어
+        ‘파리협정(’15.12)’을 채택했는데요. 파리협정은 산업화 이전 대비 지구 평균온도의 상승을
+        2℃보다 아래로 유지하고 더 나아가 1.5℃로 억제하는 것을 목표로 하고 있습니다.
+      </p>
+      <p>
+        우리나라는 국제사회의 노력에 동참하고 건강하고 넉넉한 미래를 만들어가기 위해
+        2020년 10월 28일 ‘2050 탄소중립 선언’ 및 12월 10일 ‘2050 탄소중립 비전’을 선포했습니다.
+      </p>
+    </div>
+
+    <!-- 서브타이틀 -->
+    <img
+      src="img/change_title_s.png"
+      alt="전 지구 평균기온 1.5℃ 상승과 2℃ 상승에 대한 영향 비교"
+      class="change__subtitle"
+      width="636"
+      height="25"
+    />
+
+    <!-- 그래프 인포그래픽 -->
+    <div class="change__graphwrap">
+      <img
+        src="img/carbon_graph.png"
+        alt="1.5℃ 상승과 2℃ 상승에 따른 영향 비교 인포그래픽"
+        class="change__graph"
+        width="730"
+        height="1238"
+      />
+    </div>
+  </div>
+</section>
+	
+	<!-- 온실가스 배출량과 우리의 생활 -->
+<section class="life" aria-label="온실가스 배출량과 우리의 생활">
+  <div class="life__inner">
+    <h2 class="sr-only">온실가스 배출량과 우리의 생활</h2>
+
+    <!-- 섹션 타이틀 -->
+    <img
+      src="img/carbon_life_title.png"
+      alt="온실가스 배출량과 우리의 생활"
+      class="life__titleimg"
+      width="703" height="51"
+    />
+
+    <!-- 본문 -->
+    <div class="life__text">
+      <p>
+        우리나라의 연간 온실가스 배출량을 살펴보면 모든 분야에서의 온실가스 배출 정도의 차이는 있지만,
+        개인의 생활과 사회 생활에서 주로 발생하는데요. 에너지 사용은 생활 공간과 관련이 있고, 수송 분야는
+        자동차 이용과 관련이 있으며, 농업, 산업공정, 폐기물 분야의 배출은 음식과 제품의 소비 그리고 폐기와
+        관련이 있습니다.
+      </p>
+    </div>
+
+    <!-- 범례/단위 타이틀 -->
+    <img
+      src="img/life_carbon_graph_title.png"
+      alt="분야별 온실가스 배출량과 단위 안내"
+      class="life__legend"
+      width="792" height="122"
+    />
+
+    <!-- 그래프 이미지 -->
+    <div class="life__graphwrap">
+      <img
+        src="img/carbon1_4.png"
+        alt="분야별 온실가스 배출량 그래프"
+        class="life__graph"
+        width="1280" height="563"
+      />
+    </div>
+  </div>
+</section>
+
+
+
+	
+	
+	
 </body>
 </html>
